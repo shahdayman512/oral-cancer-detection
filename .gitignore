@@ -1,0 +1,71 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.manifest
+*.spec
+pip-log.txt
+pip-delete-this-directory.txt
+.installed.cfg
+
+# Virtual environments
+venv/
+env/
+.env
+.venv
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data (large files — download from Kaggle separately)
+data/
+*.csv
+*.zip
+*.tar.gz
+
+# Model weights (use git-lfs for large models)
+models/*.h5
+models/*.pkl
+models/*.pt
+models/oral_cancer_savedmodel/
+
+# Keep metadata JSON
+!models/model_metadata.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+logs/
+*.log
+runs/
+
+# Generated plots
+*.png
+*.jpg
+gradcam_visualization.png
+sample_images.png
+augmentation_samples.png
